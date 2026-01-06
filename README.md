@@ -17,4 +17,4 @@ Railgun themes for Zed based on the VSC Railgun themes by [be5invis](https://git
 
 ## License
 
-[MIT](https://github.com/al-pharaday/zed-theme-railgun/blob/main/LICENSE)
+[MIT](https://github.com//Al-Pharaday/zed-theme-railgun/blob/main/LICENSE.txt)
